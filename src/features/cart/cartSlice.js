@@ -1,5 +1,5 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
-import axios from "axios";
+import api from "../../api";
 
 // ─────────────────────────────────────────────────────────────
 // Add to Cart
@@ -9,7 +9,7 @@ export const addToCart = createAsyncThunk(
   "cart/addToCart",
   async ({ id, quantity, color, size }, { rejectWithValue }) => {
     try {
-      const { data } = await axios.get(`/api/v1/product/${id}`);
+      const { data } = await api.get(`/product/${id}`);
       const product  = data.product;
 
       // ── Variant stock check ──────────────────────────────
