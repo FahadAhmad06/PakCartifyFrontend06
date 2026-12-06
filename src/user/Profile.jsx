@@ -2,8 +2,8 @@ import React, { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 
-import Loader from "../coponents/Loader";
-import PageTitle from "../coponents/PageTitle";
+import Loader from "../coponents/Loader.jsx";
+import PageTitle from "../coponents/PageTitle.jsx";
 
 import DashboardIcon from "@mui/icons-material/Dashboard";
 import ShoppingBagOutlinedIcon from "@mui/icons-material/ShoppingBagOutlined";
@@ -19,7 +19,7 @@ import ChevronRightIcon from "@mui/icons-material/ChevronRight";
 import { logout, removeSuccess } from "../features/user/userSlice";
 import { removeErrors } from "../features/user/userSlice";
 import { toast } from "react-toastify";
-import { getAllMyOrders } from "../features/order/OrderSlice";
+import { getAllMyOrders } from "../features/order/OrderSlice.js"; 
 
 function Profile() {
 
