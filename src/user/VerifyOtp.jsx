@@ -147,7 +147,7 @@ function VerifyOtp() {
               Verify Your <span className="text-green-700">Email</span>
             </h1>
             <p className="text-gray-500 mt-3 text-sm sm:text-base">
-              We sent a 6-digit OTP to your email. It expires in 1 minute.
+              We sent a 6-digit OTP to your email. It expires in 5 minutes.
             </p>
           </div>
 

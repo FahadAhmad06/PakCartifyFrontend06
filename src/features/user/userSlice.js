@@ -87,7 +87,7 @@ export const login = createAsyncThunk(
       return data;
     } catch (error) {
       return rejectWithValue(
-        error.response?.data || "Regitration Failed. lease try again later.",
+        error.response?.data || "Regitration Failed. Please try again later.",
       );
     }
   },

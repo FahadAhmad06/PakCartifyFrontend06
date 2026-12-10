@@ -105,7 +105,7 @@ function Register() {
 
     useEffect(() => {
         if (otpSent && pendingEmail) {
-            toast.info('OTP sent to your email. Valid for 1 minute.', {
+            toast.info('OTP sent to your email. Valid for 5 minutes.', {
                 position: 'top-center',
                 autoClose: 3000,
             });
